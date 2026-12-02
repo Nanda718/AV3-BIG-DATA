@@ -15,20 +15,20 @@ Arquivo utilizado: flights_RUH.parquet (153.308 linhas e 23 colunas originais; 1
 
 Estrutura do Repositório
 
-├── README.md
-├── requirements.txt
-├── analise_voos_RUH_simplificado.ipynb
-└── resultados/
 
-    ├── tabela_01_terminais.csv
-    ├── tabela_02_top10_companhias.csv
-    ├── tabela_03_top_rotas.csv
-    ├── tabela_04_estatisticas_diarias.csv
-    ├── fig_01_terminais_escopo.png
-    ├── fig_02_top10_companhias.png
-    ├── fig_03_top10_rotas.png
-    ├── fig_04_perfil_horario.png
-    └── fig_05_heatmap_terminal_turno.png
+    ├── README.md
+    ├── requirements.txt
+    ├── analise_voos_RUH.ipynb
+    └── resultados/
+        ├── tabela_01_terminais.csv
+        ├── tabela_02_top10_companhias.csv
+        ├── tabela_03_top_rotas.csv
+        ├── tabela_04_estatisticas_diarias.csv
+        ├── fig_01_terminais_escopo.png
+        ├── fig_02_top10_companhias.png
+        ├── fig_03_top10_rotas.png
+        ├── fig_04_perfil_horario.png
+        └── fig_05_heatmap_terminal_turno.png
 
 
 Ambiente e Dependências
