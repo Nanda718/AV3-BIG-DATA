@@ -42,9 +42,15 @@ pip install -r requirements.txt
 Ordem de Execução
 
 Abra o arquivo analise_voos_RUH_simplificado.ipynb no Google Colab ou Jupyter Notebook.
+
 Execute todas as células na sequência (Seções 1 a 7):
+
 Seção 2: Baixa a base automaticamente via kagglehub e carrega o .parquet.
+
 Seção 3: Verifica valores nulos, duplicadas e consistência das categorias.
+
 Seção 4: Remove colunas com excesso de nulos (>70%), filtra registros incompletos e cria colunas de data, hora e turno.
+
 Seção 5: Avalia a necessidade de normalização e calcula proporções percentuais.
+
 Seção 6: Gera as tabelas estatísticas e os gráficos na pasta resultados/.
