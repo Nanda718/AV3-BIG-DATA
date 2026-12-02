@@ -19,6 +19,7 @@ Estrutura do Repositório
 ├── requirements.txt
 ├── analise_voos_RUH_simplificado.ipynb
 └── resultados/
+
     ├── tabela_01_terminais.csv
     ├── tabela_02_top10_companhias.csv
     ├── tabela_03_top_rotas.csv
